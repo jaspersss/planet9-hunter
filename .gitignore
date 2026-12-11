@@ -1,0 +1,20 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Compiled binaries
+planet_hunter
+*.o
+
+# Large binary data cubes, checkpoints, and temporary files
+data/*.bin
+data/*.tmp
+data/.all_downloaded
+
+# Runtime logs
+data/*.log
+data/morning_report.txt
+
+# macOS
+.DS_Store
