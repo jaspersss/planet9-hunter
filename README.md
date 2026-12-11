@@ -50,5 +50,6 @@ Press `Ctrl + C` at any time to stop cleanly; completed tiles are recorded in `d
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+- **Code** (`src/`, `prep/`, scripts, `Makefile`): licensed under the [MIT License](LICENSE).
+- **Data & Candidate Catalogs** (`data/`): licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](data/LICENSE). Please credit the author and repository when using or citing results from `data/master_discoveries.csv`.
 
