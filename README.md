@@ -47,3 +47,8 @@ Press `Ctrl + C` at any time to stop cleanly; completed tiles are recorded in `d
 
 - `data/master_discoveries.csv`: Top candidates per tile with SNR, orbital parameters (`r_au`, `a_au`, `ecc`, `vra`, `vdec`), sky coordinates (`ra_deg`, `dec_deg`), valid frame count, and nearest Gaia DR4 source distance.
 - `data/completed_tiles.txt`: Log of all processed `0.25° × 0.25°` sky tiles.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
